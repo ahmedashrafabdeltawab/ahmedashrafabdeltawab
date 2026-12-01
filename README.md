@@ -31,6 +31,8 @@ I build **end-to-end AI systems**, from classical ML and CNNs to **LLM applicati
 | 🏢 [**Company AI Studio**](https://github.com/ahmedashrafabdeltawab/company-ai-studio) | Local-first AI workspace: chat, document Q&A with citations, PowerPoint generation, data analysis | FastAPI · React · Ollama · Docker |
 | 📈 [**Meta Ads Success Predictor**](https://github.com/ahmedashrafabdeltawab/meta-ads-success-predictor) | Pre-launch ad scoring with explainable ML, policy checks and recommendations | CatBoost · SHAP · Streamlit |
 | 🐦 [**Birds vs Drones**](https://github.com/ahmedashrafabdeltawab/birds-vs-drones-detection) | YOLOv8 localization + MobileNetV2 classifier (92% val acc); image, video and webcam app | TensorFlow · YOLOv8 · OpenCV |
+| 😷 [**Face Mask Detection**](https://github.com/ahmedashrafabdeltawab/face-mask-detection) | Real-time mask / no-mask detection: MobileNetV2 fine-tuning, **99.29% test accuracy** on 992 held-out images, webcam demo | TensorFlow · OpenCV |
+| 🙂 [**Facial Emotion Recognition**](https://github.com/ahmedashrafabdeltawab/facial-emotion-recognition) | 7-class FER-2013 CNN trained from scratch, **59.7% on PrivateTest** (human ≈ 65%), error analysis, webcam demo | TensorFlow · Keras · OpenCV |
 | 📚 [**Document RAG Chatbot**](https://github.com/ahmedashrafabdeltawab/document-rag-chatbot-langchain) | Chat with documents: hosted LLMs, section-aware chunking, local 4-bit Zephyr-7B | LangChain · Chroma · HF |
 | 🧠 [**NLP from Scratch**](https://github.com/ahmedashrafabdeltawab/nlp-language-models-from-scratch) | n-gram and LSTM language models, multi-head attention, seq2seq, sentiment, TextRank | PyTorch · Keras · NLTK |
 
