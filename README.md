@@ -39,6 +39,7 @@ I build **end-to-end AI systems**, from classical ML and CNNs to **LLM applicati
 <details>
 <summary><b>More repositories</b></summary>
 
+- 🚸 [traffic-sign-detection-yolov8](https://github.com/ahmedashrafabdeltawab/traffic-sign-detection-yolov8): day & night traffic-sign detector, YOLOv8n, mAP@50 0.84 on a held-out test split
 - 🖼️ [computer-vision-cnn-projects](https://github.com/ahmedashrafabdeltawab/computer-vision-cnn-projects): skin cancer (ISIC 2024), COVID-19 X-ray, crop disease, OpenCV OCR
 - 📊 [machine-learning-portfolio](https://github.com/ahmedashrafabdeltawab/machine-learning-portfolio): 40+ classification, regression, time-series and clustering projects
 - 🦙 [local-llm-apps-ollama](https://github.com/ahmedashrafabdeltawab/local-llm-apps-ollama): Llama 3.2 Vision, Gemma with web search, Groq chat-with-PDF
@@ -107,7 +108,7 @@ I build **end-to-end AI systems**, from classical ML and CNNs to **LLM applicati
 |---|---|
 | **LLMs & RAG** | Grounded Q&A with citations, section-aware chunking, guardrails, evaluation sets, local LLMs (Ollama, 4-bit quantization) |
 | **AI agents & automation** | Multi-API agents, scheduled routines, workflow orchestration (Claude Code, n8n, LangGraph) |
-| **Computer vision** | YOLO detection, transfer learning (MobileNetV2, ResNet50), medical imaging, OCR |
+| **Computer vision** | YOLO detection, transfer learning (MobileNetV2, ResNet50), CNNs from scratch, real-time webcam inference, medical imaging, OCR |
 | **Generative AI** | LoRA fine-tuning for diffusion models, GANs, autoencoders, TTS |
 | **Classical ML** | 40+ end-to-end tabular projects with tuning, explainability (SHAP) and honest evaluation |
 
