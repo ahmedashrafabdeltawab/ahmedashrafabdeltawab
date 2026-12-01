@@ -25,7 +25,7 @@ I build **end-to-end AI systems**, from classical ML and CNNs to **LLM applicati
 
 | Project | What it is | Stack |
 |---|---|---|
-| 👓 [**Smart Vision**](https://github.com/ahmedashrafabdeltawab/smart-vision-assistive-glasses) | Voice-driven smart glasses for blind people: menu reading (Llama 3.2 Vision OCR), Egyptian banknote detection (YOLO), Egyptian-Arabic speech. *Graduation project* | YOLO · Ollama · Gemini TTS · OpenCV |
+| 👓 [**Smart Vision**](https://github.com/ahmedashrafabdeltawab/smart-vision-assistive-glasses) | Voice-first smart glasses for blind people, 4 modes: banknote detection (YOLO), menu reading (Llama 3.2 Vision), bus guidance (YOLO + Gemini Vision OCR), scene description; voiceprint lock. *Graduation project, Excellent with Honors* | YOLO · Ollama · Gemini · wav2vec2 · OpenCV |
 | 🩺 [**Medical RAG Agent**](https://github.com/ahmedashrafabdeltawab/medical-rag-agent-gemini) | Domain-adaptable agent: RAG over clinical guidelines, guardrails, grounding checks, structured output, evaluation suite | Gemini · ChromaDB · Streamlit |
 | 🕌 [**Architecture LoRA**](https://github.com/ahmedashrafabdeltawab/sultan-hassan-architecture-lora) | LoRA fine-tune for Mamluk architecture: dataset audit, captioning, trained SD 1.5 LoRA, seed-fixed evaluation | Diffusers · ai-toolkit · LoRA |
 | 🏢 [**Company AI Studio**](https://github.com/ahmedashrafabdeltawab/company-ai-studio) | Local-first AI workspace: chat, document Q&A with citations, PowerPoint generation, data analysis | FastAPI · React · Ollama · Docker |
