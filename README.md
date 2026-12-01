@@ -2,10 +2,13 @@
 <h3 align="center">AI Engineer · Machine Learning · Deep Learning · Computer Vision · NLP · Generative AI · LLMs · RAG · AI Agents</h3>
 
 <p align="center">
+  <a href="https://ahmedashrafabdeltawab.github.io"><img src="https://img.shields.io/badge/Portfolio-ahmedashrafabdeltawab.github.io-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"/></a>
   <a href="https://www.linkedin.com/in/ahmed-ashraf-ai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.kaggle.com/ahmedashraf299"><img src="https://img.shields.io/badge/Kaggle-Notebooks%20Master-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <img src="https://img.shields.io/badge/Cairo-Egypt-CE1126?style=for-the-badge" alt="Cairo, Egypt"/>
 </p>
+
+<p align="center"><b>🌐 <a href="https://ahmedashrafabdeltawab.github.io">Visit my portfolio website</a></b>: live demos, project case studies and an in-browser RAG you can ask about me.</p>
 
 ---
 
