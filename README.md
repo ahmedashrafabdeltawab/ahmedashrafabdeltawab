@@ -14,7 +14,7 @@
 I build **end-to-end AI systems**, from classical ML and CNNs to **LLM applications, RAG pipelines and AI agents** that run in production.
 
 - 🤖 **AI Automation Engineer at 187N AI** (US-based): built AI agents and 40+ automation routines across finance, operations, marketing and BI, integrating 15+ external APIs (Shopify, Google Ads, Klaviyo, Airtable, Notion, Supabase …) with Claude Code and a cron-based swarm architecture.
-- 🏢 **AI Systems Engineer (freelance)**: I design and deliver custom AI systems for companies. Two delivered so far: a multi-tenant **AI business platform** (CRM, knowledge base with grounded AI answers, support inbox, analytics, n8n automation; FastAPI · Next.js · PostgreSQL/pgvector) and an **on-premise AI workspace** ([Company AI Studio](https://github.com/ahmedashrafabdeltawab/company-ai-studio)).
+- 🏢 **AI Systems Engineer (freelance)**: I design and deliver custom AI systems for companies. Two delivered so far: [**Mudir OS**](https://github.com/ahmedashrafabdeltawab/mudir-os-ai-business-platform), a multi-tenant AI business operating system (CRM, grounded AI assistant, support inbox, analytics, n8n automation; FastAPI · Next.js · PostgreSQL/pgvector) and an **on-premise AI workspace** ([Company AI Studio](https://github.com/ahmedashrafabdeltawab/company-ai-studio)).
 - 🧪 Previously a **freelance AI engineer at Outlier**: LLM / NLP data work for model fine-tuning.
 - 🎓 **B.Sc. Computer Science (Artificial Intelligence)**, Sadat Academy for Management Science, GPA **3.6 / 4.0**.
 - 🧑‍🏫 Python & ML instructor: **Microsoft Student Club** (2024–2025) and private tutoring.
@@ -26,6 +26,7 @@ I build **end-to-end AI systems**, from classical ML and CNNs to **LLM applicati
 
 | Project | What it is | Stack |
 |---|---|---|
+| 🏢 [**Mudir OS**](https://github.com/ahmedashrafabdeltawab/mudir-os-ai-business-platform) | AI business operating system delivered to companies: 15 modules, CRM, grounded AI assistant, support inbox, analytics, n8n automation with 102 workflow templates. [**Live demo**](https://ahmedashrafabdeltawab.github.io/mudir-os-ai-business-platform/) | FastAPI · Next.js · PostgreSQL/pgvector · n8n |
 | 👓 [**Smart Vision**](https://github.com/ahmedashrafabdeltawab/smart-vision-assistive-glasses) | Voice-first smart glasses for blind people, 4 modes: banknote detection (YOLO), menu reading (Llama 3.2 Vision), bus guidance (YOLO + Gemini Vision OCR), scene description; voiceprint lock. *Graduation project, Excellent with Honors* | YOLO · Ollama · Gemini · wav2vec2 · OpenCV |
 | 🩺 [**Medical RAG Agent**](https://github.com/ahmedashrafabdeltawab/medical-rag-agent-gemini) | Domain-adaptable agent: RAG over clinical guidelines, guardrails, grounding checks, structured output, evaluation suite | Gemini · ChromaDB · Streamlit |
 | 🕌 [**Architecture LoRA**](https://github.com/ahmedashrafabdeltawab/sultan-hassan-architecture-lora) | LoRA fine-tune for Mamluk architecture: dataset audit, captioning, trained SD 1.5 LoRA, seed-fixed evaluation | Diffusers · ai-toolkit · LoRA |
