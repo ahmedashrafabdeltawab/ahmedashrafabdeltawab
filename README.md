@@ -14,6 +14,7 @@
 I build **end-to-end AI systems**, from classical ML and CNNs to **LLM applications, RAG pipelines and AI agents** that run in production.
 
 - 🤖 **AI Automation Engineer at 187N AI** (US-based): built AI agents and 40+ automation routines across finance, operations, marketing and BI, integrating 15+ external APIs (Shopify, Google Ads, Klaviyo, Airtable, Notion, Supabase …) with Claude Code and a cron-based swarm architecture.
+- 🏢 **AI Systems Engineer (freelance)**: I design and deliver custom AI systems for companies. Two delivered so far: a multi-tenant **AI business platform** (CRM, knowledge base with grounded AI answers, support inbox, analytics, n8n automation; FastAPI · Next.js · PostgreSQL/pgvector) and an **on-premise AI workspace** ([Company AI Studio](https://github.com/ahmedashrafabdeltawab/company-ai-studio)).
 - 🧪 Previously a **freelance AI engineer at Outlier**: LLM / NLP data work for model fine-tuning.
 - 🎓 **B.Sc. Computer Science (Artificial Intelligence)**, Sadat Academy for Management Science, GPA **3.6 / 4.0**.
 - 🧑‍🏫 Python & ML instructor: **Microsoft Student Club** (2024–2025) and private tutoring.
@@ -107,6 +108,7 @@ I build **end-to-end AI systems**, from classical ML and CNNs to **LLM applicati
 | Area | Highlights |
 |---|---|
 | **LLMs & RAG** | Grounded Q&A with citations, section-aware chunking, guardrails, evaluation sets, local LLMs (Ollama, 4-bit quantization) |
+| **AI systems for companies** | Multi-tenant AI platforms, on-premise assistants, CRM + knowledge + support + automation in one product |
 | **AI agents & automation** | Multi-API agents, scheduled routines, workflow orchestration (Claude Code, n8n, LangGraph) |
 | **Computer vision** | YOLO detection, transfer learning (MobileNetV2, ResNet50), CNNs from scratch, real-time webcam inference, medical imaging, OCR |
 | **Generative AI** | LoRA fine-tuning for diffusion models, GANs, autoencoders, TTS |
