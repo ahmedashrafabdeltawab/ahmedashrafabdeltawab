@@ -2,7 +2,7 @@
 <h3 align="center">AI Engineer · Machine Learning · Deep Learning · Computer Vision · NLP · Generative AI · LLMs · RAG · AI Agents</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-ashraf-aa00b5304"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/ahmed-ashraf-ai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.kaggle.com/ahmedashraf299"><img src="https://img.shields.io/badge/Kaggle-Notebooks%20Master-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <img src="https://img.shields.io/badge/Cairo-Egypt-CE1126?style=for-the-badge" alt="Cairo, Egypt"/>
 </p>
